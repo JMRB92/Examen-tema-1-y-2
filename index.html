@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#173354">
-<meta name="description" content="Examen de Inteligencia Artificial. 50 preguntas, 30 minutos y resultado descargable en PDF. Sin envíos de datos.">
-<title>EXAMEN TEST · Inteligencia Artificial · v1.03</title>
+<meta name="description" content="Examen de Inteligencia Artificial. 50 preguntas, 30 minutos, ampliación de 10 y resultados descargables en PDF. Sin envíos de datos.">
+<title>EXAMEN TEST · Inteligencia Artificial · v1.05</title>
 <style>
 :root{color-scheme:light;--ink:#192b43;--soft:#53627a;--blue:#235ba4;--blue-deep:#183b72;--paper:#fff;--bg:#f3f6fa;--edge:#dce4ef;--good:#1d7d52;--bad:#bd3a46;--warn:#ad6d16;--shadow:0 14px 38px rgba(18,38,68,.07)}
-*{box-sizing:border-box}html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);margin:0;min-width:280px}button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible{outline:3px solid #7fb3f5;outline-offset:2px}
+*{box-sizing:border-box}html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);margin:0;min-width:280px}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7fb3f5;outline-offset:2px}
 header{background:#173354;color:white}header .shell{max-width:1050px;margin:auto;min-height:80px;display:flex;align-items:center;gap:15px;padding:12px 22px}.brandmark{width:44px;height:44px;border:1px solid #9db4d0;border-radius:12px;display:grid;place-items:center;font-size:22px;font-weight:800;flex:none}.brandtext strong{display:block;font-size:17px;letter-spacing:.035em}.brandtext small{display:block;font-size:12px;color:#d5e1f3;margin-top:4px}
-main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var(--paper);border:1px solid var(--edge);border-radius:18px;padding:30px;box-shadow:var(--shadow)}.narrow{max-width:590px;margin:18px auto}.section-title{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}.subtitle{margin:0 0 25px;color:var(--soft);font-size:14px;line-height:1.6}.hidden{display:none!important}.field{margin:0 0 18px}.field label{font-weight:650;display:block;font-size:14px;margin-bottom:8px}.field input{display:block;width:100%;height:48px;border:1px solid #afbed1;border-radius:10px;padding:0 13px;background:#fff;color:var(--ink)}.field input:invalid:focus{border-color:var(--bad)}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.primary,.secondary,.danger,.plain{border-radius:11px;padding:12px 19px;min-height:46px;font-weight:650;border:1px solid transparent;transition:filter .14s}.primary{background:var(--blue);color:#fff}.primary:hover{filter:brightness(.93)}.secondary{background:#edf3fc;color:var(--blue-deep);border-color:#d1dded}.danger{background:#fff0f0;color:var(--bad);border-color:#ecc7cc}.plain{background:transparent;color:var(--soft);border-color:var(--edge)}.full{width:100%}.notice{border:1px solid #d6e4f7;background:#f4f8ff;border-radius:12px;padding:14px 16px;color:#354968;line-height:1.5;font-size:14px}.notice.warning{background:#fffbf0;border-color:#eddaa8;color:#745216}.notice.error{background:#fff3f3;border-color:#efcaca;color:#8f303a}.info-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0}.tile{background:#f3f7fc;padding:16px;border-radius:12px;text-align:center}.tile strong{display:block;font-size:22px;color:var(--blue-deep)}.tile span{font-size:12px;color:var(--soft)}.rules{padding-left:23px;color:#37485f;line-height:1.75;margin:16px 0 25px}.rules li{margin:6px 0}
-.quiz-top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--edge);padding:10px 0;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:16px}.quiz-head{font-size:14px;color:var(--soft)}.quiz-head strong{display:block;font-size:16px;color:var(--ink);margin-top:3px}.timer{background:#e7f0fd;color:var(--blue-deep);border:1px solid #c9ddfa;border-radius:12px;padding:10px 17px;min-width:126px;text-align:center;font-weight:750;font-variant-numeric:tabular-nums;font-size:23px}.timer.urgent{background:#fff3df;color:#86520d;border-color:#f2c883}.timer.critical{background:#fee7e7;color:#a72835;border-color:#efa3aa}.progress{height:9px;background:#e7ecf3;border-radius:20px;overflow:hidden;margin:5px 0 25px}.progress div{height:100%;width:0;background:var(--blue);border-radius:20px;transition:width .14s}.question{font-size:clamp(19px,3vw,24px);font-weight:650;line-height:1.47;margin:0 0 25px;letter-spacing:-.012em}.answers{display:grid;gap:11px;margin-bottom:23px}.answer{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 16px;border:1.5px solid #ccd8e6;border-radius:12px;background:#fff;color:var(--ink);line-height:1.5;min-height:62px}.answer:hover{border-color:#7ca7dd;background:#fafcff}.answer.selected{border-color:var(--blue);background:#edf4ff;box-shadow:inset 0 0 0 1px var(--blue)}.answer-letter{display:grid;place-items:center;flex:none;width:30px;height:30px;border:1px solid #c4d0de;border-radius:8px;color:#405570;font-weight:700;background:#f5f7fa}.answer.selected .answer-letter{color:#fff;border-color:var(--blue);background:var(--blue)}.quiz-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:14px}.quiz-actions-left,.quiz-actions-right{display:flex;flex-wrap:wrap;gap:9px}.grid-title{font-size:15px;font-weight:700;margin:26px 0 10px}.grid-legend{color:var(--soft);font-size:12px;margin-bottom:13px}.question-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}.question-grid button{border:1px solid #d3deea;min-width:0;min-height:37px;background:#f6f8fb;border-radius:8px;font-weight:650;color:#526079}.question-grid button.answered{background:#e5f5ec;color:#176b46;border-color:#a8dbc0}.question-grid button.current{outline:2px solid var(--blue);outline-offset:1px;background:var(--blue);color:#fff;border-color:var(--blue)}.grid-item{display:block}.review{display:grid;gap:13px;margin:25px 0}.review-item{border:1px solid var(--edge);border-radius:12px;padding:18px;background:#fff}.review-item.good{border-left:4px solid var(--good)}.review-item.bad{border-left:4px solid var(--bad)}.review-item.blank{border-left:4px solid var(--warn)}.review-q{font-weight:700;margin-bottom:9px;line-height:1.48}.review-option{font-size:14px;line-height:1.55;margin:3px 0;color:#42546b}.review-option b{color:var(--good)}.review-option .my-wrong{color:var(--bad);font-weight:750}.review-status{font-size:13px;color:var(--soft);margin-top:11px}.score{font-variant-numeric:tabular-nums;letter-spacing:-.02em;font-size:43px;line-height:1.1;font-weight:800;color:var(--blue-deep);margin:8px 0}.result-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}.result-head .subtitle{margin-bottom:10px}.result-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}.metric{padding:15px;border:1px solid var(--edge);border-radius:11px;text-align:center}.metric b{font-size:24px;display:block}.metric span{color:var(--soft);font-size:12px}.tiny{color:var(--soft);font-size:12px;line-height:1.5}.callout{margin-top:22px}.status{min-height:20px;margin:8px 0;color:var(--bad);font-size:13px}.version{font-size:11px;color:var(--soft);text-align:right;margin-top:16px}.focus-warning{font-weight:600;color:#a15a12;font-size:13px;margin-top:10px}.noscript{padding:15px;background:#ffe6e6;color:#7a1c1c}
+main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var(--paper);border:1px solid var(--edge);border-radius:18px;padding:30px;box-shadow:var(--shadow)}.narrow{max-width:590px;margin:18px auto}.section-title{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}.subtitle{margin:0 0 25px;color:var(--soft);font-size:14px;line-height:1.6}.hidden{display:none!important}.field{margin:0 0 18px}.field label{font-weight:650;display:block;font-size:14px;margin-bottom:8px}.field input,.field select{display:block;width:100%;height:48px;border:1px solid #afbed1;border-radius:10px;padding:0 13px;background:#fff;color:var(--ink)}.field input:invalid:focus,.field select:invalid:focus{border-color:var(--bad)}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.primary,.secondary,.danger,.plain{border-radius:11px;padding:12px 19px;min-height:46px;font-weight:650;border:1px solid transparent;transition:filter .14s}.primary{background:var(--blue);color:#fff}.primary:hover{filter:brightness(.93)}.secondary{background:#edf3fc;color:var(--blue-deep);border-color:#d1dded}.danger{background:#fff0f0;color:var(--bad);border-color:#ecc7cc}.plain{background:transparent;color:var(--soft);border-color:var(--edge)}.full{width:100%}.notice{border:1px solid #d6e4f7;background:#f4f8ff;border-radius:12px;padding:14px 16px;color:#354968;line-height:1.5;font-size:14px}.notice.warning{background:#fffbf0;border-color:#eddaa8;color:#745216}.notice.error{background:#fff3f3;border-color:#efcaca;color:#8f303a}.info-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0}.tile{background:#f3f7fc;padding:16px;border-radius:12px;text-align:center}.tile strong{display:block;font-size:22px;color:var(--blue-deep)}.tile span{font-size:12px;color:var(--soft)}.rules{padding-left:23px;color:#37485f;line-height:1.75;margin:16px 0 25px}.rules li{margin:6px 0}
+.quiz-top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--edge);padding:10px 0;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:16px}.quiz-head{font-size:14px;color:var(--soft)}.quiz-head strong{display:block;font-size:16px;color:var(--ink);margin-top:3px}.timer{background:#e7f0fd;color:var(--blue-deep);border:1px solid #c9ddfa;border-radius:12px;padding:10px 17px;min-width:126px;text-align:center;font-weight:750;font-variant-numeric:tabular-nums;font-size:23px}.timer.urgent{background:#fff3df;color:#86520d;border-color:#f2c883}.timer.critical{background:#fee7e7;color:#a72835;border-color:#efa3aa}.progress{height:9px;background:#e7ecf3;border-radius:20px;overflow:hidden;margin:5px 0 25px}.progress div{height:100%;width:0;background:var(--blue);border-radius:20px;transition:width .14s}.question{font-size:clamp(19px,3vw,24px);font-weight:650;line-height:1.47;margin:0 0 25px;letter-spacing:-.012em}.answers{display:grid;gap:11px;margin-bottom:23px}.answer{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 16px;border:1.5px solid #ccd8e6;border-radius:12px;background:#fff;color:var(--ink);line-height:1.5;min-height:62px}.answer:hover{border-color:#7ca7dd;background:#fafcff}.answer.selected{border-color:var(--blue);background:#edf4ff;box-shadow:inset 0 0 0 1px var(--blue)}.answer-letter{display:grid;place-items:center;flex:none;width:30px;height:30px;border:1px solid #c4d0de;border-radius:8px;color:#405570;font-weight:700;background:#f5f7fa}.answer.selected .answer-letter{color:#fff;border-color:var(--blue);background:var(--blue)}.quiz-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:14px}.quiz-actions-left,.quiz-actions-right{display:flex;flex-wrap:wrap;gap:9px}.grid-title{font-size:15px;font-weight:700;margin:26px 0 10px}.grid-legend{color:var(--soft);font-size:12px;margin-bottom:13px}.question-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}.question-grid button{border:1px solid #d3deea;min-width:0;min-height:37px;background:#f6f8fb;border-radius:8px;font-weight:650;color:#526079}.question-grid button.answered{background:#e5f5ec;color:#176b46;border-color:#a8dbc0}.question-grid button.current{outline:2px solid var(--blue);outline-offset:1px;background:var(--blue);color:#fff;border-color:var(--blue)}.grid-item{display:block}.review{display:grid;gap:13px;margin:25px 0}.review-item{border:1px solid var(--edge);border-radius:12px;padding:18px;background:#fff}.review-item.good{border-left:4px solid var(--good)}.review-item.bad{border-left:4px solid var(--bad)}.review-item.blank{border-left:4px solid var(--warn)}.review-q{font-weight:700;margin-bottom:9px;line-height:1.48}.review-option{font-size:14px;line-height:1.55;margin:3px 0;color:#42546b}.review-option b{color:var(--good)}.review-option .my-wrong{color:var(--bad);font-weight:750}.review-status{font-size:13px;color:var(--soft);margin-top:11px}.score{font-variant-numeric:tabular-nums;letter-spacing:-.02em;font-size:43px;line-height:1.1;font-weight:800;color:var(--blue-deep);margin:8px 0}.result-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}.result-head .subtitle{margin-bottom:10px}.result-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}.metric{padding:15px;border:1px solid var(--edge);border-radius:11px;text-align:center}.metric b{font-size:24px;display:block}.metric span{color:var(--soft);font-size:12px}.tiny{color:var(--soft);font-size:12px;line-height:1.5}.callout{margin-top:22px}.status{min-height:20px;margin:8px 0;color:var(--bad);font-size:13px}.review-gate{margin:23px 0 10px;border-top:1px solid var(--edge);padding-top:8px}.version{font-size:11px;color:var(--soft);text-align:right;margin-top:16px}.focus-warning{font-weight:600;color:#a15a12;font-size:13px;margin-top:10px}.noscript{padding:15px;background:#ffe6e6;color:#7a1c1c}
 @media(max-width:700px){header .shell{min-height:69px;padding:11px 16px}main{padding:18px 10px 45px}.panel{padding:22px 16px;border-radius:14px}.section-title{font-size:23px}.question-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.question-grid button{min-height:41px}.quiz-actions{align-items:stretch}.quiz-actions-left,.quiz-actions-right{width:100%;justify-content:space-between}.quiz-actions-left>*{flex:1}.quiz-actions-right>*{flex:1}.info-tiles{gap:7px}.tile{padding:12px 5px}.tile strong{font-size:20px}.result-metrics{gap:6px}.metric{padding:12px 5px}.metric b{font-size:21px}.answer{padding:12px 10px;gap:9px}.brandtext strong{font-size:16px}}
 @media(max-width:390px){.quiz-actions-left,.quiz-actions-right{flex-direction:column}.quiz-actions-left>*,.quiz-actions-right>*{width:100%}}
-@media print{body{background:white;color:black}header,.actions,.quiz-actions,.grid-title,.question-grid,.grid-legend,.version{display:none!important}main{padding:0;max-width:none}.panel{border:0;box-shadow:none;padding:0}.review-item{break-inside:avoid}.review-item,.tile{background:#fff}}
+@media print{body{background:white;color:black}header,.actions,.quiz-actions,.grid-title,.question-grid,.grid-legend,.version{display:none!important}main{padding:0;max-width:none}.panel{border:0;box-shadow:none;padding:0}.review-item{break-inside:avoid}.review-item,.tile{background:#fff}#review-gate{display:none!important}body:not(.review-unlocked) #review-section{display:none!important}}
 </style>
 </head>
 <body>
-<header><div class="shell"><div class="brandmark" aria-hidden="true">E</div><div class="brandtext"><strong>EXAMEN TEST</strong><small>Inteligencia Artificial · v1.03</small></div></div></header>
+<header><div class="shell"><div class="brandmark" aria-hidden="true">E</div><div class="brandtext"><strong>EXAMEN TEST</strong><small>Inteligencia Artificial · v1.05</small></div></div></header>
 <main id="main">
 <section id="screen-entry" class="panel narrow" aria-labelledby="entry-title">
 <h1 id="entry-title" class="section-title">Identificación del alumno</h1>
@@ -26,7 +26,7 @@ main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var
 <form id="identity-form" novalidate>
 <div class="field"><label for="student-name">Nombre</label><input type="text" id="student-name" autocomplete="given-name" maxlength="80" required placeholder="Nombre"></div>
 <div class="field"><label for="student-surname">Apellidos</label><input type="text" id="student-surname" autocomplete="family-name" maxlength="120" required placeholder="Apellidos"></div>
-<div class="field"><label for="student-group">Grupo</label><input type="text" id="student-group" maxlength="50" required placeholder="Ej.: 1.º Bachillerato A"></div>
+<div class="field"><label for="student-group">Grupo</label><select id="student-group" required><option value="" selected disabled>Selecciona tu grupo</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
 <div id="entry-error" class="status" role="alert"></div>
 <button type="submit" class="primary full" id="accept-btn">Aceptar</button>
 </form>
@@ -35,7 +35,7 @@ main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var
 <h1 class="section-title" id="instructions-title">Instrucciones del examen</h1>
 <p id="student-confirmation" class="subtitle"></p>
 <div class="info-tiles"><div class="tile"><strong>50</strong><span>preguntas</span></div><div class="tile"><strong>30 min</strong><span>duración</span></div><div class="tile"><strong>10</strong><span>nota máxima</span></div></div>
-<ul class="rules"><li>Cada pregunta tiene cuatro opciones y solo una correcta.</li><li>Los aciertos suman <strong>0,20</strong>; los errores restan <strong>0,05</strong>; en blanco puntúa <strong>0</strong>.</li><li>Las preguntas y sus respuestas aparecen en orden aleatorio.</li><li>Puedes navegar y cambiar tus respuestas mientras quede tiempo.</li><li>El examen finaliza automáticamente al llegar a cero.</li><li>Al terminar, descarga el PDF y entrégalo a tu profesor.</li></ul>
+<ul class="rules"><li>Cada pregunta tiene cuatro opciones y solo una correcta.</li><li>Los aciertos suman <strong>0,20</strong>; los errores restan <strong>0,05</strong>; en blanco puntúa <strong>0</strong>.</li><li>Las preguntas y sus respuestas aparecen en orden aleatorio.</li><li>Puedes navegar y cambiar tus respuestas mientras quede tiempo.</li><li>Al agotarse los 30 minutos podrás aceptar una única ampliación de 10 minutos. El reloj no se detiene mientras decides; a los 40 minutos como máximo finalizará automáticamente.</li><li>Al terminar verás tu nota y podrás descargar el PDF resumen, sin preguntas ni soluciones.</li><li>Con el código de revisión podrás consultar la corrección y descargar el PDF completo con todas las preguntas.</li></ul>
 <div class="notice">El examen funciona en este dispositivo. Tus respuestas no se envían a ningún servidor. Si cierras la página, el tiempo sigue contando.</div>
 <div class="actions" style="margin-top:20px"><button class="secondary" type="button" id="back-entry">Volver</button><button type="button" class="primary" id="start-exam">Comenzar examen</button></div>
 </section>
@@ -49,11 +49,28 @@ main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var
 <h2 class="grid-title">Ir a una pregunta</h2><div class="grid-legend">Azul: actual · Verde: contestada · Gris: pendiente</div><div class="question-grid" id="question-grid" aria-label="Navegación por preguntas"></div>
 <p class="focus-warning" id="focus-notice" aria-live="polite"></p>
 </section>
+<section id="screen-extension" class="panel narrow hidden" aria-labelledby="extension-title">
+<h1 id="extension-title" class="section-title">Se han agotado los 30 minutos</h1>
+<p class="subtitle">Puedes finalizar ahora o ampliar el examen 10 minutos más. Solo puedes solicitar la ampliación una vez.</p>
+<div class="notice warning">El tiempo adicional se cuenta desde el minuto 30. Mientras decides, no puedes modificar respuestas y el reloj no se detiene. El examen termina como máximo al minuto 40.</div>
+<p class="tiny" id="extension-remaining" aria-live="polite"></p>
+<div class="actions" style="margin-top:20px"><button id="accept-extension" type="button" class="primary">Ampliar 10 minutos</button><button id="decline-extension" type="button" class="secondary">Finalizar examen</button></div>
+</section>
 <section id="screen-result" class="panel hidden" aria-labelledby="result-title">
-<div class="result-head"><div><h1 class="section-title" id="result-title">Examen finalizado</h1><p class="subtitle" id="result-student"></p><div class="score" id="result-score"></div><div class="tiny" id="result-times"></div></div><div class="actions"><button class="primary" id="download-pdf" type="button">Descargar PDF</button><button class="secondary" id="print-result" type="button">Imprimir / guardar PDF</button></div></div>
+<div class="result-head"><div><h1 class="section-title" id="result-title">Examen finalizado</h1><p class="subtitle" id="result-student"></p><div class="score" id="result-score"></div><div class="tiny" id="result-times"></div></div><div class="actions"><button class="primary" id="download-pdf" type="button">Descargar PDF de resultados</button><button class="secondary hidden" id="download-summary-pdf" type="button">Descargar solo resumen</button></div></div>
+<div class="tiny" id="result-extension" style="margin-top:12px"></div>
 <div class="result-metrics"><div class="metric"><b id="result-correct">0</b><span>Aciertos</span></div><div class="metric"><b id="result-wrong">0</b><span>Errores</span></div><div class="metric"><b id="result-blank">0</b><span>En blanco</span></div></div>
-<div class="notice">Descarga el PDF y envíaselo a tu profesor. No se envían resultados automáticamente.</div><p class="status" id="pdf-status" role="status"></p>
-<h2 class="grid-title">Revisión de las 50 preguntas (orden original)</h2><div class="review" id="review-list"></div>
+<div class="notice">Descarga el PDF de resultados y envíaselo al profesor. Solo después de introducir el código podrás descargar también el informe completo con todas las preguntas y respuestas. La aplicación nunca envía información automáticamente.</div><p class="status" id="pdf-status" role="status"></p>
+<section id="review-gate" class="review-gate" aria-labelledby="review-gate-title">
+<h2 class="grid-title" id="review-gate-title">Consultar corrección completa</h2>
+<p class="subtitle" style="margin-bottom:12px">Introduce el código facilitado por el profesor para consultar la corrección y activar el PDF completo con las 50 preguntas, las cuatro opciones, tu elección y la respuesta correcta.</p>
+<form id="review-form" class="actions" autocomplete="off">
+<label class="field" style="flex:1;min-width:180px;margin:0"><span class="hidden">Código de revisión</span><input type="password" id="review-code" placeholder="Código de revisión" aria-label="Código de revisión" required autocomplete="off"></label>
+<button class="secondary" type="submit">Desbloquear soluciones</button>
+</form>
+<p id="review-error" role="alert" class="status"></p>
+</section>
+<section id="review-section" class="hidden" aria-label="Corrección de las 50 preguntas"><h2 class="grid-title">Revisión de las 50 preguntas (orden original)</h2><div class="review" id="review-list"></div></section>
 <div class="actions"><button type="button" class="plain" id="new-exam">Nuevo examen</button></div>
 </section>
 <section id="screen-failure" class="panel narrow hidden"><h1 class="section-title">No se puede iniciar el examen</h1><div class="notice error" id="fatal-message"></div></section>
@@ -63,9 +80,12 @@ main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var
 <script>
 (()=>{
 'use strict';
-const VERSION='1.03', KEY='exam-test:1.03:attempt', DURATION=30*60*1000, TOTAL=50;
+const VERSION='1.05', KEY='exam-test:1.05:attempt', DURATION=30*60*1000, EXTRA_DURATION=10*60*1000, TOTAL=50;
+const REVIEW_CODE='123456789';
+const OLD_KEY='exam-test:1.04:attempt';
+let reviewUnlocked=false;
 const el=id=>document.getElementById(id);
-const screens=['entry','instructions','resume','quiz','result','failure'];
+const screens=['entry','instructions','resume','quiz','extension','result','failure'];
 let bank=[],lookup=new Map(),attempt=null,draft=null, timerId=null,storageWorks=true,fullScreenRequested=false,focusFlag=false;
 function show(name){for(const id of screens)el('screen-'+id).classList.toggle('hidden',id!==name);if(name!=='quiz')stopTimer();if(name!=='quiz'&&document.fullscreenElement){try{document.exitFullscreen().catch(()=>{})}catch(e){}}window.scrollTo(0,0)}
 function fail(message){el('fatal-message').textContent=message;show('failure')}
@@ -74,9 +94,12 @@ function shuffle(xs){const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=ra
 function validateBank(arr){if(!Array.isArray(arr)||arr.length!==TOTAL)throw Error('El banco debe tener exactamente 50 preguntas.');let ids=new Set();for(let q of arr){if(!Number.isInteger(q.id)||q.id<1||q.id>50||ids.has(q.id)||typeof q.question!=='string'||!q.question.trim())throw Error('Identificadores o enunciados de preguntas incorrectos.');ids.add(q.id);if(!Array.isArray(q.options)||q.options.length!==4)throw Error(`La pregunta ${q.id} no contiene cuatro opciones.`);let opt=new Set(q.options.map(o=>o.id));if(opt.size!==4||!['A','B','C','D'].every(x=>opt.has(x))||!opt.has(q.correctOptionId)||q.options.some(o=>!o.text||!String(o.text).trim()))throw Error(`Opciones inválidas en pregunta ${q.id}.`)}return arr.slice().sort((a,b)=>a.id-b.id)}
 function save(){if(!storageWorks||!attempt)return;try{localStorage.setItem(KEY,JSON.stringify(attempt))}catch(e){storageWorks=false;if(!el('focus-notice').textContent)el('focus-notice').textContent='Aviso: este navegador impide guardar el progreso. No cierres la pestaña.'}}
 function load(){try{const raw=localStorage.getItem(KEY);return raw?JSON.parse(raw):null}catch(e){storageWorks=false;return null}}
-function erase(){attempt=null;try{localStorage.removeItem(KEY)}catch(e){}}
-function isValidAttempt(a){if(!a||a.version!==VERSION||!a.student||typeof a.startedAt!=='number'||typeof a.deadlineAt!=='number'||!Array.isArray(a.order)||a.order.length!==TOTAL||new Set(a.order).size!==TOTAL||!a.order.every(id=>lookup.has(id))||!a.optionOrder||!a.answers||!Number.isInteger(a.cursor)||a.cursor<0||a.cursor>=TOTAL)return false;return a.order.every(id=>Array.isArray(a.optionOrder[id])&&a.optionOrder[id].length===4&&new Set(a.optionOrder[id]).size===4&&a.optionOrder[id].every(oid=>['A','B','C','D'].includes(oid))&&(a.answers[id]===null||typeof a.answers[id]==='undefined'||['A','B','C','D'].includes(a.answers[id])))}
-function makeAttempt(){let now=Date.now();const options={};const order=shuffle(bank.map(q=>q.id));for(const q of bank)options[q.id]=shuffle(q.options.map(o=>o.id));return {version:VERSION,id:(globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():'local-'+now+'-'+Math.random().toString(36).slice(2)),student:{...draft},startedAt:now,deadlineAt:now+DURATION,finishedAt:null,status:'active',order,optionOrder:options,answers:Object.fromEntries(bank.map(q=>[q.id,null])),cursor:0,incidents:[],questions:bank}}
+function erase(){attempt=null;reviewUnlocked=false;document.body.classList.remove('review-unlocked');try{localStorage.removeItem(KEY);localStorage.removeItem(OLD_KEY)}catch(e){}}
+function isValidAttempt(a){
+if(!a||a.version!==VERSION||!a.student||!['A','B','C','D','E','F','G','H'].includes(a.student.group)||typeof a.startedAt!=='number'||typeof a.deadlineAt!=='number'||!['active','extension-pending','finished'].includes(a.status)||!Array.isArray(a.order)||a.order.length!==TOTAL||new Set(a.order).size!==TOTAL||!a.order.every(id=>lookup.has(id))||!a.optionOrder||!a.answers||!Number.isInteger(a.cursor)||a.cursor<0||a.cursor>=TOTAL)return false;
+if(typeof a.extensionGranted!=='boolean'||a.deadlineAt!==(a.startedAt+DURATION+(a.extensionGranted?EXTRA_DURATION:0)))return false;
+return a.order.every(id=>Array.isArray(a.optionOrder[id])&&a.optionOrder[id].length===4&&new Set(a.optionOrder[id]).size===4&&a.optionOrder[id].every(oid=>['A','B','C','D'].includes(oid))&&(a.answers[id]===null||typeof a.answers[id]==='undefined'||['A','B','C','D'].includes(a.answers[id])))}
+function makeAttempt(){let now=Date.now();const options={};const order=shuffle(bank.map(q=>q.id));for(const q of bank)options[q.id]=shuffle(q.options.map(o=>o.id));return {version:VERSION,id:(globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():'local-'+now+'-'+Math.random().toString(36).slice(2)),student:{...draft},startedAt:now,deadlineAt:now+DURATION,extensionGranted:false,extensionGrantedAt:null,finishedAt:null,status:'active',order,optionOrder:options,answers:Object.fromEntries(bank.map(q=>[q.id,null])),cursor:0,incidents:[],questions:bank}}
 function count(){let c=0;for(const q of bank)if(attempt.answers[q.id]!==null&&typeof attempt.answers[q.id]!=='undefined')c++;return c}
 function calc(){let correct=0,wrong=0,blank=0;for(const q of bank){const choice=attempt.answers[q.id]??null;if(choice===null)blank++;else if(choice===q.correctOptionId)correct++;else wrong++}return {correct,wrong,blank,score:Math.max(0,Math.min(10,Math.round((correct*20-wrong*5)/100*100)/100))}}
 function formatDT(t){return new Date(t).toLocaleString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'})}
@@ -86,32 +109,216 @@ function identSubmit(e){e.preventDefault();const name=el('student-name').value.t
 function start(){if(!draft)return;attempt=makeAttempt();save();renderQuiz();show('quiz');startTimer();requestFullScreen()}
 function requestFullScreen(){if(document.documentElement.requestFullscreen){fullScreenRequested=true;try{const p=document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{fullScreenRequested=false})}catch(e){fullScreenRequested=false}}}
 function stopTimer(){if(timerId!==null){clearInterval(timerId);timerId=null}}
-function tick(){if(!attempt||attempt.status!=='active'){stopTimer();return}const remaining=Math.max(0,attempt.deadlineAt-Date.now());const secs=Math.ceil(remaining/1000);const m=Math.floor(secs/60),s=secs%60;el('timer').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;el('timer').classList.toggle('urgent',remaining<=5*60*1000&&remaining>60*1000);el('timer').classList.toggle('critical',remaining<=60*1000);if(remaining<=0)finish(true)}
-function startTimer(){stopTimer();tick();if(attempt&&attempt.status==='active')timerId=setInterval(tick,350)}
+function offerExtension(){
+ if(!attempt||attempt.status!=='active'||attempt.extensionGranted)return;
+ attempt.status='extension-pending';save();show('extension');startTimer();
+}
+function acceptExtension(){
+ if(!attempt||attempt.status!=='extension-pending')return;
+ if(Date.now()>=attempt.startedAt+DURATION+EXTRA_DURATION){finalize('Tiempo agotado sin ampliación',attempt.startedAt+DURATION);return}
+ attempt.extensionGranted=true;attempt.extensionGrantedAt=Date.now();attempt.deadlineAt=attempt.startedAt+DURATION+EXTRA_DURATION;attempt.status='active';save();renderQuiz();show('quiz');startTimer();
+}
+function declineExtension(){if(attempt?.status==='extension-pending')finalize('Finalizado sin ampliación',attempt.startedAt+DURATION)}
+function finalize(reason,when){
+ if(!attempt||!['active','extension-pending'].includes(attempt.status))return;
+ attempt.status='finished';attempt.finishedAt=when;attempt.finishReason=reason;save();renderResult();show('result');
+}
+function tick(){
+if(!attempt||!['active','extension-pending'].includes(attempt.status)){stopTimer();return}
+const now=Date.now();
+if(attempt.status==='extension-pending'){
+ const availableUntil=attempt.startedAt+DURATION+EXTRA_DURATION;
+ if(now>=availableUntil){finalize('Tiempo agotado sin ampliación',attempt.startedAt+DURATION);return}
+ const seconds=Math.ceil((availableUntil-now)/1000);
+ el('extension-remaining').textContent=`La opción de ampliación deja de estar disponible en ${Math.floor(seconds/60)} min ${String(seconds%60).padStart(2,'0')} s.`;
+ return
+}
+const remaining=Math.max(0,attempt.deadlineAt-now);
+const secs=Math.ceil(remaining/1000),m=Math.floor(secs/60),s=secs%60;
+el('timer').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+el('timer').classList.toggle('urgent',remaining<=5*60*1000&&remaining>60*1000);
+el('timer').classList.toggle('critical',remaining<=60*1000);
+if(remaining<=0){if(attempt.extensionGranted)finalize('Tiempo agotado con ampliación',attempt.deadlineAt);else offerExtension()}
+}
+function startTimer(){stopTimer();tick();if(timerId===null&&attempt&&['active','extension-pending'].includes(attempt.status))timerId=setInterval(tick,350)}
 function qAt(){return lookup.get(attempt.order[attempt.cursor])}
 function renderQuiz(){if(!attempt||attempt.status!=='active')return;const q=qAt();safeText(el('student-quiz-name'),`${attempt.student.name} ${attempt.student.surname} · ${attempt.student.group}`);el('question-count').textContent=`Pregunta ${attempt.cursor+1} de ${TOTAL}`;safeText(el('question-text'),q.question);const a=el('answer-options');a.replaceChildren();attempt.optionOrder[q.id].forEach((oid,i)=>{const opt=q.options.find(o=>o.id===oid),btn=document.createElement('button');btn.type='button';btn.className='answer'+(attempt.answers[q.id]===oid?' selected':'');btn.setAttribute('aria-pressed',String(attempt.answers[q.id]===oid));btn.setAttribute('aria-label',`Respuesta ${String.fromCharCode(65+i)}: ${opt.text}`);const letter=document.createElement('span');letter.className='answer-letter';letter.textContent=String.fromCharCode(65+i);const copy=document.createElement('span');copy.textContent=opt.text;btn.append(letter,copy);btn.addEventListener('click',()=>choose(q.id,oid));a.append(btn)});el('prev-q').disabled=attempt.cursor===0;el('clear-answer').disabled=attempt.answers[q.id]==null;el('next-q').classList.toggle('hidden',attempt.cursor===TOTAL-1);el('finish-exam').classList.toggle('hidden',attempt.cursor!==TOTAL-1);renderGrid();let answered=count();el('progress-bar').style.width=`${answered/TOTAL*100}%`;el('progress-track').setAttribute('aria-valuenow',String(answered));el('focus-notice').textContent=(!storageWorks?'Este navegador no permite guardar el progreso. No cierres esta página.':focusFlag?'Se ha registrado una salida de la pestaña o de pantalla completa.':'')}
-function choose(id,oid){if(!attempt||attempt.status!=='active')return;attempt.answers[id]=oid;save();renderQuiz()}
-function goTo(i){if(!attempt||attempt.status!=='active'||i<0||i>=TOTAL)return;attempt.cursor=i;save();renderQuiz();window.scrollTo(0,0)}
+function choose(id,oid){if(!attempt||attempt.status!=='active')return;if(Date.now()>=attempt.deadlineAt){tick();return}attempt.answers[id]=oid;save();renderQuiz()}
+function goTo(i){if(!attempt||attempt.status!=='active'||i<0||i>=TOTAL)return;if(Date.now()>=attempt.deadlineAt){tick();return}attempt.cursor=i;save();renderQuiz();window.scrollTo(0,0)}
 function renderGrid(){const g=el('question-grid');g.replaceChildren();attempt.order.forEach((id,i)=>{const b=document.createElement('button');b.type='button';b.textContent=String(i+1);b.setAttribute('aria-label',`Ir a pregunta ${i+1}${attempt.answers[id]!=null?', contestada':', sin contestar'}`);b.className=(attempt.answers[id]!=null?'answered ':'')+(i===attempt.cursor?'current':'');b.setAttribute('aria-current',i===attempt.cursor?'step':'false');b.addEventListener('click',()=>goTo(i));g.append(b)})}
-function finish(auto){if(!attempt||attempt.status!=='active')return;const answered=count(),blank=TOTAL-answered;if(!auto&&!window.confirm(`¿Finalizar el examen?\nContestadas: ${answered}. Sin contestar: ${blank}.\nNo podrás modificar tus respuestas.`))return;attempt.status='finished';attempt.finishedAt=auto?attempt.deadlineAt:Math.min(Date.now(),attempt.deadlineAt);attempt.finishReason=auto?'Tiempo agotado':'Entrega voluntaria';save();renderResult();show('result')}
+function finish(auto){
+ if(!attempt||attempt.status!=='active')return;
+ if(Date.now()>=attempt.deadlineAt){tick();return}
+ const answered=count(),blank=TOTAL-answered;
+ if(!auto&&!window.confirm(`¿Finalizar el examen?\nContestadas: ${answered}. Sin contestar: ${blank}.\nNo podrás modificar tus respuestas.`))return;
+ finalize(auto?'Tiempo agotado':'Entrega voluntaria',auto?attempt.deadlineAt:Date.now())
+}
 function resultStatus(q){const a=attempt.answers[q.id]??null;return a===null?'Sin contestar':a===q.correctOptionId?'Correcta':'Incorrecta'}
-function renderResult(){if(!attempt)return;const x=calc();el('result-student').textContent=`${attempt.student.name} ${attempt.student.surname} · ${attempt.student.group}`;el('result-score').textContent=`${x.score.toFixed(2).replace('.',',')} / 10`;el('result-times').textContent=`Inicio: ${formatDT(attempt.startedAt)} · Fin: ${formatDT(attempt.finishedAt)} · Duración: ${elapsedString(attempt.finishedAt-attempt.startedAt)}`;el('result-correct').textContent=x.correct;el('result-wrong').textContent=x.wrong;el('result-blank').textContent=x.blank;const r=el('review-list');r.replaceChildren();for(const q of bank){const state=resultStatus(q),wrapper=document.createElement('article');wrapper.className='review-item '+(state==='Correcta'?'good':state==='Incorrecta'?'bad':'blank');const title=document.createElement('div');title.className='review-q';title.textContent=`${q.id}. ${q.question}`;wrapper.append(title);for(const o of q.options){const p=document.createElement('div');p.className='review-option';const bold=document.createElement('b');bold.textContent=o.id===q.correctOptionId?' ✓ Correcta':'';const mark=document.createElement('span');if(o.id===attempt.answers[q.id]&&o.id!==q.correctOptionId){mark.className='my-wrong';mark.textContent=' · Tu respuesta'}else if(o.id===attempt.answers[q.id])mark.textContent=' · Tu respuesta';p.append(document.createTextNode(`${o.id}) ${o.text}`),bold,mark);wrapper.append(p)}const status=document.createElement('div');status.className='review-status';status.textContent=`Resultado: ${state} · Tu respuesta: ${attempt.answers[q.id]??'En blanco'} · Correcta: ${q.correctOptionId}`;wrapper.append(status);r.append(wrapper)}el('pdf-status').textContent=''}
+function renderResult(){
+if(!attempt)return;
+reviewUnlocked=false;document.body.classList.remove('review-unlocked');el('download-pdf').textContent='Descargar PDF de resultados';el('download-summary-pdf').classList.add('hidden');
+const x=calc();el('result-student').textContent=`${attempt.student.name} ${attempt.student.surname} · Grupo ${attempt.student.group}`;
+el('result-score').textContent=`${x.score.toFixed(2).replace('.',',')} / 10`;
+el('result-times').textContent=`Fecha y hora: ${formatDT(attempt.finishedAt)} · Inicio: ${formatDT(attempt.startedAt)} · Duración: ${elapsedString(attempt.finishedAt-attempt.startedAt)}`;
+el('result-extension').textContent=`Ampliación de 10 minutos: ${attempt.extensionGranted?'SÍ':'NO'} · Tiempo máximo autorizado: ${attempt.extensionGranted?'40':'30'} minutos`;
+el('result-correct').textContent=x.correct;el('result-wrong').textContent=x.wrong;el('result-blank').textContent=x.blank;
+el('review-gate').classList.remove('hidden');el('review-section').classList.add('hidden');el('review-code').value='';el('review-error').textContent='';el('review-list').replaceChildren();el('pdf-status').textContent=''
+}
+function unlockReview(e){
+e.preventDefault();if(!attempt||attempt.status!=='finished')return;
+if(el('review-code').value.trim()!==REVIEW_CODE){el('review-error').textContent='Código incorrecto. No se pueden consultar las soluciones.';el('review-code').value='';return}
+el('review-error').textContent='';el('review-code').value='';reviewUnlocked=true;document.body.classList.add('review-unlocked');el('download-pdf').textContent='Descargar PDF completo (50 preguntas)';el('download-summary-pdf').classList.remove('hidden');el('review-gate').classList.add('hidden');el('review-section').classList.remove('hidden');renderReview()
+}
+function renderReview(){
+const r=el('review-list');r.replaceChildren();for(const q of bank){const state=resultStatus(q),wrapper=document.createElement('article');wrapper.className='review-item '+(state==='Correcta'?'good':state==='Incorrecta'?'bad':'blank');const title=document.createElement('div');title.className='review-q';title.textContent=`${q.id}. ${q.question}`;wrapper.append(title);for(const o of q.options){const p=document.createElement('div');p.className='review-option';const bold=document.createElement('b');bold.textContent=o.id===q.correctOptionId?' ✓ Correcta':'';const mark=document.createElement('span');if(o.id===attempt.answers[q.id]&&o.id!==q.correctOptionId){mark.className='my-wrong';mark.textContent=' · Tu respuesta'}else if(o.id===attempt.answers[q.id])mark.textContent=' · Tu respuesta';p.append(document.createTextNode(`${o.id}) ${o.text}`),bold,mark);wrapper.append(p)}const status=document.createElement('div');status.className='review-status';status.textContent=`Resultado: ${state} · Tu respuesta: ${attempt.answers[q.id]??'En blanco'} · Correcta: ${q.correctOptionId}`;wrapper.append(status);r.append(wrapper)}
+}
 function fileBase(){const stem=[attempt.student.name,attempt.student.surname,attempt.student.group].map(v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'_').replace(/^_+|_+$/g,'').slice(0,42)).join('_');return `EXAMEN_${stem}_${new Date(attempt.finishedAt).toISOString().slice(0,10)}`}
-/* Descarga de PDF totalmente local, sin servidores ni bibliotecas externas. */
-const PDF={W:595.28,H:841.89,L:44,R:43,T:42,B:42};
+/* Generador PDF nativo sin dependencias externas. Dibuja texto vectorial en todas las paginas. */
 const CP1252={8364:128,8218:130,402:131,8222:132,8230:133,8224:134,8225:135,710:136,8240:137,352:138,8249:139,338:140,381:142,8216:145,8217:146,8220:147,8221:148,8226:149,8211:150,8212:151,732:152,8482:153,353:154,8250:155,339:156,382:158,376:159};
 function winHex(txt){let hex='';for(const c of String(txt)){let v=c.codePointAt(0);if(v>255)v=CP1252[v]??63;hex+=v.toString(16).padStart(2,'0')}return hex.toUpperCase()}
-function createPdf(){const pages=[];let lines=[],y=0;const ctx=document.createElement('canvas').getContext('2d');const width=PDF.W-PDF.L-PDF.R;const color={black:'0.10 0.17 0.27',muted:'0.36 0.42 0.52',blue:'0.12 0.32 0.58',green:'0.10 0.44 0.31',red:'0.66 0.18 0.21',amber:'0.53 0.36 0.13'};function newPage(){lines=[];pages.push(lines);y=PDF.H-PDF.T}function wrap(t,size,bold,indent){ctx.font=`${bold?'bold ':'normal '}${size}px Arial`;const max=width-indent-5,out=[];for(const part of String(t).split('\n')){if(!part.trim()){out.push('');continue}let line='';for(const word of part.trim().split(/\s+/)){const next=line?line+' '+word:word;if(line&&ctx.measureText(next).width>max){out.push(line);line=word}else line=next}out.push(line)}return out}function draw(t,{size=9.4,bold=false,leading=size*1.42,after=3,indent=0,tone='black'}={}){for(const line of wrap(t,size,bold,indent)){if(y-leading<PDF.B)newPage();y-=leading;const font=bold?'F2':'F1';let cm=`BT /${font} ${size.toFixed(2)} Tf ${color[tone]} rg 1 0 0 1 ${(PDF.L+indent).toFixed(2)} ${y.toFixed(2)} Tm`;let sections=line.split('→');for(let i=0;i<sections.length;i++){if(sections[i])cm+=` <${winHex(sections[i])}> Tj`;if(i<sections.length-1)cm+=` /F3 ${size.toFixed(2)} Tf <AE> Tj /${font} ${size.toFixed(2)} Tf`}lines.push(cm+' ET')}y-=after}
-function rule(){if(y-13<PDF.B)newPage();y-=5;lines.push(`0.85 0.89 0.94 RG 0.65 w ${PDF.L} ${y.toFixed(2)} m ${(PDF.W-PDF.R).toFixed(2)} ${y.toFixed(2)} l S`);y-=9}
-function heightOf(q){let h=wrap(`${q.id}. ${q.question}`,10,true,0).length*14.5+7;for(let o of q.options)h+=wrap(`${o.id}) ${o.text}`,9,false,10).length*12.8+2;h+=33;return h}
-newPage();draw('EXAMEN TEST — INTELIGENCIA ARTIFICIAL',{size:15.6,bold:true,leading:22,after:11,tone:'blue'});draw(`Alumno: ${attempt.student.name} ${attempt.student.surname}`,{bold:true,size:11});draw(`Grupo: ${attempt.student.group}`,{size:10});draw(`Fecha y hora de inicio: ${formatDT(attempt.startedAt)}`);draw(`Fecha y hora de finalización: ${formatDT(attempt.finishedAt)}`);draw(`Tiempo empleado: ${elapsedString(attempt.finishedAt-attempt.startedAt)}`);const score=calc();draw(`NOTA FINAL: ${score.score.toFixed(2).replace('.',',')} / 10`,{size:15,bold:true,leading:22,after:7,tone:'blue'});draw(`Aciertos: ${score.correct}  |  Errores: ${score.wrong}  |  Sin contestar: ${score.blank}`,{size:10,bold:true,after:7});draw(`Motivo de finalización: ${attempt.finishReason}`,{size:9.3,after:7,tone:'muted'});rule();draw('REVISIÓN — 50 PREGUNTAS EN SU ORDEN ORIGINAL',{size:11,bold:true,leading:17,after:13});for(const q of bank){if(heightOf(q)>y-PDF.B)newPage();const answer=attempt.answers[q.id]??null;const state=resultStatus(q);draw(`${q.id}. ${q.question}`,{size:10,bold:true,leading:14.5,after:7});for(const o of q.options){let suffix=[o.id===answer?'[Alumno]':'',o.id===q.correctOptionId?'[Correcta]':''].filter(Boolean).join(' ');draw(`${o.id}) ${o.text}${suffix?'  '+suffix:''}`,{size:9,leading:12.8,indent:10,after:2})}draw(`Respuesta: ${answer??'En blanco'}  |  Correcta: ${q.correctOptionId}  |  ${state}`,{size:9.2,bold:true,leading:13,after:6,tone:state==='Correcta'?'green':state==='Incorrecta'?'red':'amber'});rule()}
-if(attempt.incidents?.length){if(y-65<PDF.B)newPage();draw('INCIDENCIAS DE NAVEGACIÓN',{size:11,bold:true,leading:16,after:6});for(const item of attempt.incidents)draw(`${formatDT(item.at)} — ${item.type}`,{size:9,leading:13})}
-pages.forEach((commands,i)=>{commands.push(`BT /F1 8 Tf 0.40 0.46 0.55 rg 1 0 0 1 ${PDF.L} 24 Tm <${winHex(`EXAMEN TEST v1.03 — Página ${i+1} de ${pages.length}`)}> Tj ET`)});
-const enc=new TextEncoder(),chunks=[],offset=[0];let pos=0;function put(s){const b=typeof s==='string'?enc.encode(s):s;chunks.push(b);pos+=b.length}function obj(id,body){offset[id]=pos;put(`${id} 0 obj\n${body}\nendobj\n`)}put('%PDF-1.4\n');obj(1,'<< /Type /Catalog /Pages 2 0 R >>');const pagesIds=pages.map((_,i)=>6+2*i);obj(2,`<< /Type /Pages /Count ${pages.length} /Kids [${pagesIds.map(n=>n+' 0 R').join(' ')}] >>`);obj(3,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');obj(4,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');obj(5,'<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>');pages.forEach((list,i)=>{const id=pagesIds[i],cid=id+1,stream=enc.encode(list.join('\n')+'\n');obj(id,`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${PDF.W} ${PDF.H}] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents ${cid} 0 R >>`);offset[cid]=pos;put(`${cid} 0 obj\n<< /Length ${stream.length} >>\nstream\n`);put(stream);put('endstream\nendobj\n')});const xref=pos,totalObjs=6+2*pages.length;put(`xref\n0 ${totalObjs}\n0000000000 65535 f \n`);for(let n=1;n<totalObjs;n++)put(`${String(offset[n]).padStart(10,'0')} 00000 n \n`);put(`trailer\n<< /Size ${totalObjs} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);return new Blob(chunks,{type:'application/pdf'})}
-function downloadPdf(){if(!attempt||attempt.status!=='finished')return;const btn=el('download-pdf');btn.disabled=true;try{const blob=createPdf();if(blob.size<1000)throw Error('El documento generado está vacío.');const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=fileBase()+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);el('pdf-status').textContent='PDF generado. Revisa tu carpeta de descargas.';el('pdf-status').style.color='var(--good)'}catch(e){console.error('Error generando PDF:',e);el('pdf-status').textContent='No se pudo descargar el PDF. Utiliza «Imprimir / guardar PDF».';el('pdf-status').style.color='var(--bad)'}finally{btn.disabled=false}}
-function bootstrap(){try{bank=validateBank(JSON.parse(el('exam-question-bank').textContent));lookup=new Map(bank.map(q=>[q.id,q]))}catch(e){fail('Error de preguntas: '+e.message);return}const saved=load();if(saved&&Array.isArray(saved.questions)){try{const oldBank=validateBank(saved.questions);bank=oldBank;lookup=new Map(bank.map(q=>[q.id,q]))}catch(e){}}if(saved&&isValidAttempt(saved)){attempt=saved;if(attempt.status==='finished'&&Number.isFinite(attempt.finishedAt)){renderResult();show('result')}else if(attempt.status==='active'){if(Date.now()>=attempt.deadlineAt){finish(true)}else{el('resume-summary').textContent=`${attempt.student.name} ${attempt.student.surname} · ${attempt.student.group}`;show('resume')}}else show('entry')}else show('entry')}
-el('identity-form').addEventListener('submit',identSubmit);el('back-entry').addEventListener('click',()=>show('entry'));el('start-exam').addEventListener('click',start);el('resume-exam').addEventListener('click',()=>{renderQuiz();show('quiz');startTimer()});el('abandon-exam').addEventListener('click',()=>{if(window.confirm('¿Abandonar este examen? Se perderán las respuestas y el tiempo no podrá recuperarse.')){erase();show('entry')}});el('prev-q').addEventListener('click',()=>goTo(attempt.cursor-1));el('next-q').addEventListener('click',()=>goTo(attempt.cursor+1));el('clear-answer').addEventListener('click',()=>{if(!attempt||attempt.status!=='active')return;attempt.answers[qAt().id]=null;save();renderQuiz()});el('finish-exam').addEventListener('click',()=>finish(false));el('download-pdf').addEventListener('click',downloadPdf);el('print-result').addEventListener('click',()=>window.print());el('new-exam').addEventListener('click',()=>{if(window.confirm('¿Crear un examen nuevo? Se borrará la copia local del anterior. Asegúrate de haber descargado el PDF.')){erase();draft=null;el('identity-form').reset();show('entry');refreshPublicQuestions()}});
-document.addEventListener('visibilitychange',()=>{if(attempt&&attempt.status==='active'){if(document.hidden){focusFlag=true;attempt.incidents.push({at:Date.now(),type:'Salida de la pestaña'});save()}else{tick();if(!el('screen-quiz').classList.contains('hidden'))el('focus-notice').textContent='Se ha registrado una salida de la pestaña o de pantalla completa.'}}});window.addEventListener('focus',()=>{if(attempt&&attempt.status==='active')tick()});window.addEventListener('pageshow',()=>{if(attempt&&attempt.status==='active')tick()});document.addEventListener('fullscreenchange',()=>{if(attempt&&attempt.status==='active'&&fullScreenRequested&&!document.fullscreenElement){focusFlag=true;attempt.incidents.push({at:Date.now(),type:'Salida de pantalla completa'});save();el('focus-notice').textContent='Se ha registrado una salida de pantalla completa.';fullScreenRequested=false}});
+class LocalPdf {
+ constructor(){this.W=595.28;this.H=841.89;this.L=46;this.R=46;this.pages=[];this.page();const canvas=document.createElement('canvas');this.ctx=canvas.getContext('2d')}
+ page(){this.pages.push([]);this.commands=this.pages[this.pages.length-1];this.cursor=0}
+ rgb(hex){const n=hex.replace('#','');return [0,2,4].map(i=>(parseInt(n.slice(i,i+2),16)/255).toFixed(3)).join(' ')}
+ rect(x,y,w,h,fill){this.commands.push(`${this.rgb(fill)} rg ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`)}
+ measure(str,size=10,bold=false){this.ctx.font=`${bold?'700':'400'} ${size}px Arial`;return this.ctx.measureText(String(str).replace(/→/g,'→')).width*1.012}
+ wrap(text,size,width,bold=false){const words=String(text).trim().split(/\s+/),lines=[];let line='';for(const word of words){const next=line?line+' '+word:word;if(this.measure(next,size,bold)<=width){line=next;continue}if(line)lines.push(line);line='';if(this.measure(word,size,bold)<=width){line=word;continue}let part='';for(const c of word){if(part&&this.measure(part+c,size,bold)>width){lines.push(part);part=c}else part+=c}line=part}if(line)lines.push(line);return lines.length?lines:['']}
+ text(str,x,y,size=10,bold=false,hex='#253348'){
+  // SymbolEncoding: codigo 0xAE representa la flecha derecha U+2192.
+  const color=this.rgb(hex),parts=String(str).split('→');let xx=x;
+  for(let i=0;i<parts.length;i++){
+   const part=parts[i];if(part){this.commands.push(`BT /${bold?'F2':'F1'} ${size.toFixed(2)} Tf ${color} rg 1 0 0 1 ${xx.toFixed(2)} ${y.toFixed(2)} Tm <${winHex(part)}> Tj ET`);xx+=this.measure(part,size,bold)}
+   if(i<parts.length-1){this.commands.push(`BT /F3 ${size.toFixed(2)} Tf ${color} rg 1 0 0 1 ${xx.toFixed(2)} ${y.toFixed(2)} Tm <AE> Tj ET`);xx+=size*1.05}
+  }
+ }
+ lines(text,x,y,size,width,leading=13,bold=false,color='#253348'){const ls=this.wrap(text,size,width,bold);for(const l of ls){this.text(l,x,y,size,bold,color);y-=leading}return y}
+ serialize(){
+  const encode=new TextEncoder(),num=this.pages.length,offset=[];let pos=0;const blocks=[];
+  function put(x){const v=typeof x==='string'?encode.encode(x):x;blocks.push(v);pos+=v.byteLength}
+  function object(id,body){offset[id]=pos;put(`${id} 0 obj\n${body}\nendobj\n`)}
+  put('%PDF-1.4\n');object(1,'<< /Type /Catalog /Pages 2 0 R >>');
+  const kids=this.pages.map((_,i)=>`${6+i*2} 0 R`).join(' ');
+  object(2,`<< /Type /Pages /Count ${num} /Kids [${kids}] >>`);
+  object(3,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');
+  object(4,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');
+  object(5,'<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>');
+  for(let i=0;i<num;i++){
+   const pageId=6+i*2,streamId=7+i*2;
+   object(pageId,`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${this.W} ${this.H}] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents ${streamId} 0 R >>`);
+   const payload=encode.encode(this.pages[i].join('\n')+'\n');offset[streamId]=pos;
+   put(`${streamId} 0 obj\n<< /Length ${payload.length} >>\nstream\n`);put(payload);put('endstream\nendobj\n');
+  }
+  const maxId=5+num*2,xref=pos;
+  put(`xref\n0 ${maxId+1}\n0000000000 65535 f \n`);
+  for(let id=1;id<=maxId;id++)put(`${String(offset[id]).padStart(10,'0')} 00000 n \n`);
+  put(`trailer\n<< /Size ${maxId+1} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+  return new Blob(blocks,{type:'application/pdf'})
+ }
+}
+function createPdf(detailed=false){
+ if(!attempt||attempt.status!=='finished')throw Error('Debes finalizar el examen antes de generar el PDF.');
+ if(detailed&&!reviewUnlocked)throw Error('Para descargar el PDF completo introduce el código de revisión.');
+ const pdf=new LocalPdf(),usable=pdf.W-pdf.L-pdf.R,statistics=calc();
+ // Portada común en ambos documentos: el PDF normal no revela preguntas ni soluciones.
+ pdf.rect(0,pdf.H-113,pdf.W,113,'#173354');
+ pdf.text('EXAMEN TEST',pdf.L,pdf.H-54,22,true,'#FFFFFF');
+ pdf.text(detailed?'INFORME COMPLETO DE CORRECCIÓN':'RESULTADOS DEL EXAMEN',pdf.L,pdf.H-83,12,true,'#D7E7FA');
+ let y=pdf.H-149;
+ function field(label,value){pdf.text(label,pdf.L,y,9,true,'#64748B');y-=17;y=pdf.lines(String(value),pdf.L,y,11,usable,15,false,'#1B2B43');y-=16}
+ field('NOMBRE Y APELLIDOS',`${attempt.student.name} ${attempt.student.surname}`);
+ field('GRUPO',attempt.student.group);
+ field('FECHA Y HORA DE FINALIZACIÓN',formatDT(attempt.finishedAt));
+ field('INICIO DEL EXAMEN',formatDT(attempt.startedAt));
+ field('TIEMPO REAL EMPLEADO',elapsedString(attempt.finishedAt-attempt.startedAt));
+ pdf.rect(pdf.L,y-77,usable,79,'#EAF2FC');
+ pdf.text('NOTA FINAL',pdf.L+16,y-22,10,true,'#284C80');
+ pdf.text(`${statistics.score.toFixed(2).replace('.',',')} / 10`,pdf.L+16,y-59,25,true,'#173B72');
+ pdf.text(`Aciertos: ${statistics.correct}    Errores: ${statistics.wrong}    En blanco: ${statistics.blank}`,pdf.L+208,y-49,10,true,'#233C5E');
+ y-=109;
+ field('TIEMPO PREVISTO', '30 minutos');
+ field('AMPLIACIÓN DE 10 MINUTOS',attempt.extensionGranted?'Sí, solicitada y utilizada':'No solicitada');
+ field('TIEMPO MÁXIMO AUTORIZADO',attempt.extensionGranted?'40 minutos':'30 minutos');
+ if(attempt.extensionGranted&&Number.isFinite(attempt.extensionGrantedAt))field('MOMENTO EN QUE SOLICITÓ LA AMPLIACIÓN',formatDT(attempt.extensionGrantedAt));
+ field('MOTIVO DE FINALIZACIÓN',attempt.finishReason||'Finalización del examen');
+ y-=7;
+ pdf.lines(detailed?'Este documento incluye las 50 preguntas, sus cuatro opciones originales, la respuesta elegida por el alumno, la solución y la valoración de cada pregunta.':'Este PDF contiene únicamente resultados. No incluye preguntas, respuestas del alumno ni soluciones.',pdf.L,y,9.5,usable,14,false,'#56677C');
+ if(detailed){
+  pdf.page();let top=pdf.H-83;
+  const drawHeader=()=>{pdf.rect(0,pdf.H-54,pdf.W,54,'#173354');pdf.text('REVISIÓN DETALLADA · 50 PREGUNTAS',pdf.L,pdf.H-33,12,true,'#FFFFFF')};
+  drawHeader();
+  for(const q of bank){
+   const selected=attempt.answers[q.id]??null;
+   const outcome=selected===null?'SIN CONTESTAR':selected===q.correctOptionId?'CORRECTA':'INCORRECTA';
+   const label=outcome==='CORRECTA'?'#187450':outcome==='INCORRECTA'?'#B83140':'#9B6B17';
+   const titleLines=pdf.wrap(q.question,10.1,usable-28,true);
+   const options=q.options.map(o=>{
+    const picked=o.id===selected,correct=o.id===q.correctOptionId;
+    const tag=(correct&&picked?'  [CORRECTA Y ELEGIDA]':correct?'  [SOLUCIÓN]':picked?'  [ELEGIDA]':'');
+    return {picked,correct,lines:pdf.wrap(`${o.id}) ${o.text}${tag}`,9.1,usable-36,false)};
+   });
+   const height=32+titleLines.length*13.4+7+options.reduce((n,o)=>n+o.lines.length*11.8+5,0)+26;
+   if(top-height<56){pdf.page();top=pdf.H-83;drawHeader()}
+   pdf.rect(pdf.L,top-height,usable,height-2,'#F7F9FC');
+   pdf.rect(pdf.L,top-height,3.5,height-2,label);
+   let cursor=top-18;
+   pdf.text(`PREGUNTA ${String(q.id).padStart(2,'0')}  ·  ${outcome}`,pdf.L+14,cursor,10.4,true,label);cursor-=19;
+   for(const line of titleLines){pdf.text(line,pdf.L+14,cursor,10.1,true,'#15273C');cursor-=13.4}
+   cursor-=7;
+   for(const o of options){
+    const color=o.correct?'#136C4B':o.picked?'#B83140':'#33465E';
+    for(const line of o.lines){pdf.text(line,pdf.L+22,cursor,9.1,false,color);cursor-=11.8}
+    cursor-=5;
+   }
+   cursor-=2;
+   pdf.text(`Elegida: ${selected??'En blanco'}   |   Solución: ${q.correctOptionId}   |   Resultado: ${outcome}`,pdf.L+14,cursor,8.7,true,label);
+   top-=height+12;
+  }
+ }
+ // Pie de página en todas las páginas. Solo incluye metadatos, nunca el código.
+ const totalPages=pdf.pages.length;
+ pdf.pages.forEach((commands,i)=>{
+  const keep=pdf.commands;pdf.commands=commands;
+  pdf.rect(pdf.L,40,usable,0.8,'#E1E8EF');
+  pdf.text(`EXAMEN TEST v1.05 · ${detailed?'Corrección detallada':'Resumen de resultados'} · Documento local`,pdf.L,26,8,false,'#65758A');
+  pdf.text(`Página ${i+1} de ${totalPages}`,pdf.W-pdf.R-81,26,8,false,'#65758A');
+  pdf.commands=keep;
+ });
+ return pdf.serialize();
+}
+function savePdf(detailed){
+ const buttons=[el('download-pdf'),el('download-summary-pdf')].filter(Boolean);
+ buttons.forEach(b=>b.disabled=true);
+ try{
+  const blob=createPdf(detailed);
+  if(blob.size<1100)throw Error('El documento generado está vacío.');
+  const url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=fileBase()+(detailed?'_CORRECCION_COMPLETA':'_RESULTADO')+'.pdf';
+  document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+  el('pdf-status').textContent=detailed?'PDF completo generado, con las 50 preguntas y la corrección.':'PDF resumen generado, sin preguntas ni soluciones.';
+  el('pdf-status').style.color='var(--good)';
+ }catch(e){console.error('Error al generar el PDF:',e);el('pdf-status').textContent='No se pudo generar el PDF: '+e.message;el('pdf-status').style.color='var(--bad)'}
+ finally{buttons.forEach(b=>b.disabled=false)}
+}
+function downloadPdf(){savePdf(reviewUnlocked)}
+
+function bootstrap(){
+ try{bank=validateBank(JSON.parse(el('exam-question-bank').textContent));lookup=new Map(bank.map(q=>[q.id,q]))}catch(e){fail('Error de preguntas: '+e.message);return}
+ let saved=load();
+ if(!saved){try{const legacy=localStorage.getItem(OLD_KEY);if(legacy){const previous=JSON.parse(legacy);if(previous&&previous.version==='1.04'){previous.version=VERSION;saved=previous}}}catch(e){/* sin datos antiguos */}}
+ if(saved&&Array.isArray(saved.questions)){try{const oldBank=validateBank(saved.questions);bank=oldBank;lookup=new Map(bank.map(q=>[q.id,q]))}catch(e){}}
+ if(saved&&isValidAttempt(saved)){
+  attempt=saved;save();
+  if(attempt.status==='finished'&&Number.isFinite(attempt.finishedAt)){renderResult();show('result')}
+  else if(attempt.status==='extension-pending'){show('extension');startTimer()}
+  else if(attempt.status==='active'){
+   if(Date.now()>=attempt.deadlineAt){tick();if(attempt.status==='active'){show('resume')}}
+   else{el('resume-summary').textContent=`${attempt.student.name} ${attempt.student.surname} · ${attempt.student.group}`;show('resume')}
+  }else show('entry')
+ }else show('entry')
+}
+el('identity-form').addEventListener('submit',identSubmit);el('back-entry').addEventListener('click',()=>show('entry'));el('start-exam').addEventListener('click',start);el('resume-exam').addEventListener('click',()=>{tick();if(!attempt||attempt.status!=='active')return;renderQuiz();show('quiz');startTimer()});el('abandon-exam').addEventListener('click',()=>{if(window.confirm('¿Abandonar este examen? Se perderán las respuestas y el tiempo no podrá recuperarse.')){erase();show('entry')}});el('prev-q').addEventListener('click',()=>goTo(attempt.cursor-1));el('next-q').addEventListener('click',()=>goTo(attempt.cursor+1));el('clear-answer').addEventListener('click',()=>{if(!attempt||attempt.status!=='active')return;if(Date.now()>=attempt.deadlineAt){tick();return}attempt.answers[qAt().id]=null;save();renderQuiz()});el('finish-exam').addEventListener('click',()=>finish(false));el('download-pdf').addEventListener('click',downloadPdf);el('download-summary-pdf').addEventListener('click',()=>savePdf(false));el('review-form').addEventListener('submit',unlockReview);el('accept-extension').addEventListener('click',acceptExtension);el('decline-extension').addEventListener('click',declineExtension);el('new-exam').addEventListener('click',()=>{if(window.confirm('¿Crear un examen nuevo? Se borrará la copia local del anterior. Asegúrate de haber descargado el PDF.')){erase();draft=null;el('identity-form').reset();show('entry');refreshPublicQuestions()}});
+document.addEventListener('visibilitychange',()=>{if(attempt&&['active','extension-pending'].includes(attempt.status)){if(document.hidden){focusFlag=true;attempt.incidents.push({at:Date.now(),type:'Salida de la pestaña'});save()}else{tick();if(!el('screen-quiz').classList.contains('hidden'))el('focus-notice').textContent='Se ha registrado una salida de la pestaña o de pantalla completa.'}}});window.addEventListener('focus',()=>{if(attempt&&['active','extension-pending'].includes(attempt.status))tick()});window.addEventListener('pageshow',()=>{if(attempt&&['active','extension-pending'].includes(attempt.status))tick()});document.addEventListener('fullscreenchange',()=>{if(attempt&&attempt.status==='active'&&fullScreenRequested&&!document.fullscreenElement){focusFlag=true;attempt.incidents.push({at:Date.now(),type:'Salida de pantalla completa'});save();el('focus-notice').textContent='Se ha registrado una salida de pantalla completa.';fullScreenRequested=false}});
 /* En GitHub Pages el JSON externo es editable. La lectura es opcional: no bloquea la interfaz
    y nunca envía datos del alumnado. En un HTML local se usa el banco incorporado. */
 async function refreshPublicQuestions(){
