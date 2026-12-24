@@ -83,6 +83,7 @@ main{max-width:1050px;margin:0 auto;padding:32px 20px 58px}.panel{background:var
 const VERSION='1.05', KEY='exam-test:1.05:attempt', DURATION=30*60*1000, EXTRA_DURATION=10*60*1000, TOTAL=50;
 const REVIEW_CODE='123456789';
 const OLD_KEY='exam-test:1.04:attempt';
+const LEGACY_CLAIM_KEY=KEY+':legacy-claimed';
 let reviewUnlocked=false;
 const el=id=>document.getElementById(id);
 const screens=['entry','instructions','resume','quiz','extension','result','failure'];
@@ -92,9 +93,18 @@ function fail(message){el('fatal-message').textContent=message;show('failure')}
 function randomInt(max){if(globalThis.crypto&&crypto.getRandomValues){const buf=new Uint32Array(1);const bound=Math.floor(0x100000000/max)*max;let n;do{crypto.getRandomValues(buf);n=buf[0]}while(n>=bound);return n%max}return Math.floor(Math.random()*max)}
 function shuffle(xs){const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=randomInt(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 function validateBank(arr){if(!Array.isArray(arr)||arr.length!==TOTAL)throw Error('El banco debe tener exactamente 50 preguntas.');let ids=new Set();for(let q of arr){if(!Number.isInteger(q.id)||q.id<1||q.id>50||ids.has(q.id)||typeof q.question!=='string'||!q.question.trim())throw Error('Identificadores o enunciados de preguntas incorrectos.');ids.add(q.id);if(!Array.isArray(q.options)||q.options.length!==4)throw Error(`La pregunta ${q.id} no contiene cuatro opciones.`);let opt=new Set(q.options.map(o=>o.id));if(opt.size!==4||!['A','B','C','D'].every(x=>opt.has(x))||!opt.has(q.correctOptionId)||q.options.some(o=>!o.text||!String(o.text).trim()))throw Error(`Opciones inválidas en pregunta ${q.id}.`)}return arr.slice().sort((a,b)=>a.id-b.id)}
+function sameQuestionBank(candidate){
+ try{
+  const old=validateBank(candidate),current=validateBank(bank);
+  if(old.length!==current.length)return false;
+  return old.every((q,i)=>{const now=current[i];return q.id===now.id&&q.question===now.question&&q.correctOptionId===now.correctOptionId&&JSON.stringify(q.options.map(o=>[o.id,o.text]))===JSON.stringify(now.options.map(o=>[o.id,o.text]));});
+ }catch(e){return false}
+}
+function belongsToThisApp(previous){return !!(previous&&previous.version==='1.04'&&Array.isArray(previous.questions)&&sameQuestionBank(previous.questions))}
+
 function save(){if(!storageWorks||!attempt)return;try{localStorage.setItem(KEY,JSON.stringify(attempt))}catch(e){storageWorks=false;if(!el('focus-notice').textContent)el('focus-notice').textContent='Aviso: este navegador impide guardar el progreso. No cierres la pestaña.'}}
 function load(){try{const raw=localStorage.getItem(KEY);return raw?JSON.parse(raw):null}catch(e){storageWorks=false;return null}}
-function erase(){attempt=null;reviewUnlocked=false;document.body.classList.remove('review-unlocked');try{localStorage.removeItem(KEY);localStorage.removeItem(OLD_KEY)}catch(e){}}
+function erase(){attempt=null;reviewUnlocked=false;document.body.classList.remove('review-unlocked');try{localStorage.removeItem(KEY)}catch(e){}}
 function isValidAttempt(a){
 if(!a||a.version!==VERSION||!a.student||!['A','B','C','D','E','F','G','H'].includes(a.student.group)||typeof a.startedAt!=='number'||typeof a.deadlineAt!=='number'||!['active','extension-pending','finished'].includes(a.status)||!Array.isArray(a.order)||a.order.length!==TOTAL||new Set(a.order).size!==TOTAL||!a.order.every(id=>lookup.has(id))||!a.optionOrder||!a.answers||!Number.isInteger(a.cursor)||a.cursor<0||a.cursor>=TOTAL)return false;
 if(typeof a.extensionGranted!=='boolean'||a.deadlineAt!==(a.startedAt+DURATION+(a.extensionGranted?EXTRA_DURATION:0)))return false;
@@ -304,11 +314,22 @@ function downloadPdf(){savePdf(reviewUnlocked)}
 
 function bootstrap(){
  try{bank=validateBank(JSON.parse(el('exam-question-bank').textContent));lookup=new Map(bank.map(q=>[q.id,q]))}catch(e){fail('Error de preguntas: '+e.message);return}
- let saved=load();
- if(!saved){try{const legacy=localStorage.getItem(OLD_KEY);if(legacy){const previous=JSON.parse(legacy);if(previous&&previous.version==='1.04'){previous.version=VERSION;saved=previous}}}catch(e){/* sin datos antiguos */}}
+ let saved=load(),legacyClaim=null;
+ if(!saved){
+  try{
+   if(!localStorage.getItem(LEGACY_CLAIM_KEY)){
+    const legacy=localStorage.getItem(OLD_KEY);
+    if(legacy){
+     const previous=JSON.parse(legacy);
+     if(belongsToThisApp(previous)){previous.version=VERSION;saved=previous;legacyClaim=String(previous.id||'claimed')}
+    }
+   }
+  }catch(e){/* la clave heredada compartida se conserva intacta */}
+ }
  if(saved&&Array.isArray(saved.questions)){try{const oldBank=validateBank(saved.questions);bank=oldBank;lookup=new Map(bank.map(q=>[q.id,q]))}catch(e){}}
  if(saved&&isValidAttempt(saved)){
   attempt=saved;save();
+  if(legacyClaim){try{if(localStorage.getItem(KEY))localStorage.setItem(LEGACY_CLAIM_KEY,legacyClaim)}catch(e){}}
   if(attempt.status==='finished'&&Number.isFinite(attempt.finishedAt)){renderResult();show('result')}
   else if(attempt.status==='extension-pending'){show('extension');startTimer()}
   else if(attempt.status==='active'){
