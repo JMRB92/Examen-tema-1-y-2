@@ -1,0 +1,20 @@
+name: Legacy exam storage isolation
+on:
+  push:
+    branches: [fix/legacy-attempt-ownership-20261224]
+  pull_request:
+    paths:
+      - "index.html"
+      - "tests/legacy-storage-identity.test.mjs"
+      - ".github/workflows/legacy-storage-isolation.yml"
+permissions:
+  contents: read
+jobs:
+  legacy-storage-isolation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/legacy-storage-identity.test.mjs
